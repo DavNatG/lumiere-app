@@ -1,10 +1,10 @@
-# 🍽️ Lumière - Premium Restaurant App & Real-Time Admin Dashboard
+# Lumière - Premium Restaurant App & Real-Time Admin Dashboard
 
 Lumière es una aplicación web Full-Stack diseñada para restaurantes de alta gama, que combina una experiencia de cliente elegante y fluida con un potente panel de administración en tiempo real. El sistema permite gestionar un catálogo dinámico de productos, monitorear ventas en tiempo real y visualizar métricas financieras críticas de forma instantánea.
 
 ---
 
-## 🚀 Desafíos Técnicos y Soluciones Implementadas
+## Desafíos Técnicos y Soluciones Implementadas
 
 ### 1. Arquitectura Reactiva en Tiempo Real (WebSockets)
 * **Desafío:** Evitar la recarga constante de la página (*polling*) en el panel de administración para ver nuevas órdenes o cambios en la facturación.
@@ -20,7 +20,7 @@ Lumière es una aplicación web Full-Stack diseñada para restaurantes de alta g
 
 ---
 
-## 🛠️ Stack Tecnológico
+## Stack Tecnológico
 
 * **Frontend:** Next.js (App Router), React, TypeScript, Tailwind CSS.
 * **Backend & Base de Datos:** Supabase (PostgreSQL, Row Level Security, Realtime WebSockets).
@@ -29,7 +29,7 @@ Lumière es una aplicación web Full-Stack diseñada para restaurantes de alta g
 
 ---
 
-## ⚙️ Instalación Local
+## Instalación Local
 
 Si deseas clonar el proyecto y correrlo en tu entorno local, sigue estos pasos:
 
@@ -47,4 +47,5 @@ Crea un archivo .env.local en la raíz del proyecto basándote en el archivo .en
 NEXT_PUBLIC_SUPABASE_URL=tu_url_de_supabase
 NEXT_PUBLIC_SUPABASE_ANON_KEY=tu_clave_anonima
 
-4. **Iniciar el servidor de desarrollo:**pnpm dev
+4. **Iniciar el servidor de desarrollo:**
+5. pnpm dev
